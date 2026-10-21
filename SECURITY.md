@@ -1,7 +1,6 @@
 # Security
 
 ## Reporting Security Issues
+Report a security issue to the IBM Product Security Incident Response Team (PSIRT) via https://hackerone.com/ibm. More details can be found under the IBM Security Vulnerability Management pages.
 
-**Please do not report security vulnerabilities through public GitHub issues.**
-
-To report a security issue go to the [IBM Security Vulnerability Management](https://www.ibm.com/support/pages/ibm-security-vulnerability-management) page where you can report anonymously or via email.
+Thank you for helping to keep the project secure!
